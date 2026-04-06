@@ -1,0 +1,9 @@
+com\example\azuretestng\client\AzureDevOpsClient.class
+com\example\azuretestng\annotation\AzureTestCase.class
+com\example\azuretestng\model\TestResult$TestCase.class
+com\example\azuretestng\model\TestRunRequest.class
+com\example\azuretestng\model\TestRunResponse.class
+com\example\azuretestng\config\AzureConfig.class
+com\example\azuretestng\model\TestResult.class
+com\example\azuretestng\listener\AzureTestListener.class
+com\example\azuretestng\utils\BatchProcessor.class
